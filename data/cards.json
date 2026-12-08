@@ -864,7 +864,17 @@
       "vendorEn": "Hygon",
       "model": "DCU Z100",
       "arch": "DTK · 类 ROCm",
-      "projects": []
+      "projects": [{
+  "name": "z100-vllm",
+  "repo": "https://github.com/sibadaaa/z100-vllm",
+  "maintainers": ["sibadaaa"],
+  "status": "verified",
+  "summary": "专为海光 DCU Z100/Z100L（gfx906）优化的 LLM 推理引擎",
+  "scope": ["推理加速", "融合算子"],
+  "frameworks": ["vLLM"],
+  "highlights": ["Qwen/Qwen3.8-27B-FP8（4×gfx906，TP=4，MTP k=2 生产验证）DTK 26.04 + torch 2.11.0+das + 自编 Triton 3.6 + Qwen3.8-27B-FP8 TP=4。 生产实测（同口径）：7.5k 单流 ≈51–52 t/s（MTP k=2，引擎生成段）， 128k ≈50 t/s（131k 实测 50.65），131k 冷 TTFT 203 s"],
+  "links": [{ "label": "项目地址", "url": "https://github.com/sibadaaa/z100-vllm" }]
+}]
     },
     {
       "id": "dcu-z100l",
@@ -872,7 +882,17 @@
       "vendorEn": "Hygon",
       "model": "DCU Z100L",
       "arch": "DTK · 类 ROCm",
-      "projects": []
+      "projects": [{
+  "name": "z100-vllm",
+  "repo": "https://github.com/sibadaaa/z100-vllm",
+  "maintainers": ["sibadaaa"],
+  "status": "verified",
+  "summary": "专为海光 DCU Z100/Z100L（gfx906）优化的 LLM 推理引擎",
+  "scope": ["推理加速", "融合算子"],
+  "frameworks": ["vLLM"],
+  "highlights": ["Qwen/Qwen3.8-27B-FP8（4×gfx906，TP=4，MTP k=2 生产验证）DTK 26.04 + torch 2.11.0+das + 自编 Triton 3.6 + Qwen3.8-27B-FP8 TP=4。 生产实测（同口径）：7.5k 单流 ≈51–52 t/s（MTP k=2，引擎生成段）， 128k ≈50 t/s（131k 实测 50.65），131k 冷 TTFT 203 s"],
+  "links": [{ "label": "项目地址", "url": "https://github.com/sibadaaa/z100-vllm" }]
+}]
     },
     {
       "id": "metax-c500",
